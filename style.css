@@ -1,0 +1,124 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #dac9c9;
+      color: #fff;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .greeting {
+      font-size: 1.2rem;
+      font-weight: bold;
+      
+    }
+
+    .clock {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-left: 80%;
+      margin-top: -15px;
+      
+    }
+
+    .calculator {
+      background: #222;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      max-width: 450px;
+      width: 100%;
+    }
+
+    .display {
+      background: #000;
+      color: #0f0;
+      font-size: 1.8rem;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      text-align: right;
+      word-wrap: break-word;
+      min-height: 90px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    button {
+      padding: 20px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #444;
+      color: #fff;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #666;
+    }
+
+    .operator {
+      background: #ff9500;
+    }
+
+    .operator:hover {
+      background: #e68900;
+    }
+
+    .equal {
+      grid-column: span 2;
+      background: #28a745;
+    }
+
+    .equal:hover {
+      background: #218838;
+    }
+
+    .clear {
+      background: #dc3545;
+    }
+
+    .clear:hover {
+      background: #c82333;
+    }
+
+    .delete {
+      background: #6c757d;
+    }
+
+    .delete:hover {
+      background: #5a6268;
+    }
+
+    @media (max-width: 480px) {
+      .display {
+        font-size: 1.4rem;
+      }
+      button {
+        padding: 15px;
+        font-size: 1rem;
+      }
+    }
